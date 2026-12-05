@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key><string>com.manish.MacWallpaper.url</string>
+            <key>CFBundleURLSchemes</key><array><string>macwallpaper</string></array>
+        </dict>
+    </array>
+    <key>LSApplicationCategoryType</key><string>public.app-category.graphics-design</string>
+    <key>NSLocationUsageDescription</key><string>MacWallpaper can use your approximate location to calculate sunrise and sunset for day/night wallpapers. It is only used on this Mac. You can choose a city instead.</string>
+    <key>NSLocationWhenInUseUsageDescription</key><string>MacWallpaper can use your approximate location to calculate sunrise and sunset for day/night wallpapers. It is only used on this Mac. You can choose a city instead.</string>
+</dict>
+</plist>

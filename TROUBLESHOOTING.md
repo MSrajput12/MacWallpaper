@@ -1,0 +1,11 @@
+# Troubleshooting
+- **Build errors** – the code was never compiled; report the first errors. Check Xcode ≥ 15 and macOS SDK ≥ 14.
+- **Wallpaper doesn't change** – macOS may refuse `setDesktopImageURL` for a display; the error banner shows the reason. Try another file.
+- **Wallpaper shows on only one Space** – live wallpapers use a desktop-level window with "all Spaces" behaviour; Space/Mission Control behaviour needs checking on your Mac.
+- **Video stutters / high CPU** – Performance page → Battery Saver or Balanced; lower the frame-rate cap; avoid effects such as blur on 4K video.
+- **Video stops after sleep** – should resume automatically on wake; if not, toggle pause/resume from the menu bar item and report it.
+- **Login item not starting** – System Settings → General → Login Items; approve MacWallpaper.
+- **Screen saver blank** – press "Sync Content"; the saver runs sandboxed in macOS's legacy host; video may be unsupported there. Use still images.
+- **Sunrise/sunset wrong** – pick a city manually instead of using your location.
+- **File missing** – the item shows "missing"; use Locate or Remove from Library.
+- **Reset** – quit the app and move `~/Library/Application Support/MacWallpaper` aside (corrupt files are quarantined automatically).
